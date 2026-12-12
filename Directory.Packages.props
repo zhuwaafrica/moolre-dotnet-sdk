@@ -24,7 +24,7 @@
 
   <!-- Test-only dependencies (xunit v3 runs on Microsoft.Testing.Platform; no VSTest packages needed). -->
   <ItemGroup>
-    <PackageVersion Include="xunit.v3" Version="4.0.3" />
+    <PackageVersion Include="xunit.v3" Version="4.0.4" />
     <!-- Code coverage for the test run (a Microsoft.Testing.Platform extension; see CONTRIBUTING.md). -->
     <PackageVersion Include="Microsoft.Testing.Extensions.CodeCoverage" Version="18.12.0" />
   </ItemGroup>
